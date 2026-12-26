@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practice project for Azure Static Web Apps.">
+  <title>CloudLaunch | Azure Static Web App</title>
+  <style>
+    :root { --navy:#071a3d; --blue:#0878d1; --sky:#eaf5ff; --ink:#17233a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#f8fbff; }
+    nav { max-width:1100px; margin:auto; padding:1.1rem 1.4rem; display:flex; justify-content:space-between; align-items:center; }
+    .brand { font-weight:800; font-size:1.2rem; color:var(--navy); } .brand span { color:var(--blue); }
+    .hero { background:linear-gradient(130deg,var(--navy),#0c5495); color:white; padding:5.7rem 1.4rem 6.5rem; text-align:center; }
+    .hero div { max-width:720px; margin:auto; } h1 { font-size:clamp(2.3rem,6vw,4.7rem); margin:0 0 1rem; line-height:1.05; }
+    .hero p { font-size:1.15rem; line-height:1.6; color:#d8edff; max-width:620px; margin:0 auto 2rem; }
+    .button { display:inline-block; background:#52c4ff; color:#06204c; border:0; border-radius:7px; padding:.85rem 1.25rem; font-weight:bold; cursor:pointer; text-decoration:none; }
+    main { max-width:1100px; margin:-3.2rem auto 0; padding:0 1.4rem 3rem; } .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+    .card { background:white; border:1px solid #d7e6f4; padding:1.35rem; border-radius:10px; box-shadow:0 9px 20px #13315412; } .icon{font-size:1.55rem;} h2 { margin:.75rem 0 .5rem; color:var(--navy); } .card p{color:#52627c;line-height:1.55;margin:0;}
+    #message { margin:1.6rem auto 0; max-width:650px; text-align:center; color:#165a8e; font-weight:bold; min-height:1.3em; }
+    footer { text-align:center; padding:2rem; color:#5a6980; background:var(--sky); }
+    @media (max-width:700px) { .grid { grid-template-columns:1fr; } .hero {padding:4rem 1.2rem 5rem;} }
+  </style>
+</head>
+<body>
+  <nav><div class="brand">Cloud<span>Launch</span></div><div>Azure Static Web Apps Practice</div></nav>
+  <header class="hero"><div>
+    <h1>Your first site is ready for Azure.</h1>
+    <p>This plain HTML, CSS, and JavaScript project can be deployed automatically from GitHub with Azure Static Web Apps.</p>
+    <a class="button" href="#features">Explore the demo</a>
+  </div></header>
+  <main id="features"><div class="grid">
+    <article class="card"><div class="icon">⚡</div><h2>Fast deployment</h2><p>Push a change to GitHub and Azure automatically builds and deploys your site.</p></article>
+    <article class="card"><div class="icon">🌍</div><h2>Global hosting</h2><p>Static assets are delivered through Azure's globally distributed platform.</p></article>
+    <article class="card"><div class="icon">🔒</div><h2>HTTPS included</h2><p>Your default Azure Static Web Apps domain is secured with HTTPS.</p></article>
+  </div><p id="message"></p></main>
+  <footer><button class="button" id="practiceButton">Test JavaScript</button><p>Built for Azure learning practice.</p></footer>
+  <script>
+    document.getElementById('practiceButton').addEventListener('click', () => {
+      document.getElementById('message').textContent = 'Success - your static web app JavaScript is working!';
+    });
+  </script>
+</body>
+</html>
